@@ -1,0 +1,171 @@
+.study-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--color-bg-page);
+}
+
+/* ── Tabs ─────────────────────────────────────────────────────────────────── */
+
+.study-tabs {
+  display: flex;
+  flex-direction: row;
+  gap: 16rpx;
+  padding: 24rpx 32rpx 16rpx;
+}
+
+.study-tab {
+  flex: 1;
+  padding: 18rpx 0;
+  text-align: center;
+  font-size: 28rpx;
+  color: var(--color-text-hint);
+  background: var(--color-bg-card);
+  border: 1rpx solid var(--color-border);
+  border-radius: 16rpx;
+
+  &--active {
+    color: var(--color-idea-text);
+    background: var(--color-idea-bg);
+    border-color: var(--color-idea);
+    font-weight: 500;
+  }
+}
+
+.study-scroll {
+  flex: 1;
+  padding: 0 32rpx;
+  box-sizing: border-box;
+}
+
+.study-loading {
+  display: block;
+  text-align: center;
+  margin-top: 80rpx;
+  font-size: 26rpx;
+  color: var(--color-text-hint);
+}
+
+/* ── Cards ────────────────────────────────────────────────────────────────── */
+
+.study-card {
+  margin-top: 20rpx;
+  padding: 24rpx;
+  background: var(--color-bg-card);
+  border: 1rpx solid var(--color-border);
+  border-radius: 16rpx;
+}
+
+.study-card-head {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 16rpx;
+}
+
+.study-word {
+  font-size: 32rpx;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.study-phonetic {
+  font-size: 24rpx;
+  color: var(--color-text-hint);
+}
+
+.study-mistake-type {
+  font-size: 22rpx;
+  color: var(--color-summary-text);
+  background: var(--color-summary-bg);
+  padding: 4rpx 16rpx;
+  border-radius: 8rpx;
+}
+
+.study-original {
+  display: block;
+  margin-top: 12rpx;
+  font-size: 28rpx;
+  color: var(--color-text-primary);
+}
+
+.study-correction {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  color: var(--color-success);
+}
+
+.study-translation {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  color: var(--color-text-body);
+}
+
+.study-context {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: var(--color-text-hint);
+  font-style: italic;
+}
+
+.study-note {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: var(--color-text-hint);
+}
+
+.study-card-foot {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 16rpx;
+  padding-top: 12rpx;
+  border-top: 1rpx solid var(--color-border);
+}
+
+.study-meta {
+  font-size: 22rpx;
+  color: var(--color-text-hint);
+}
+
+/* ── Empty / login states ─────────────────────────────────────────────────── */
+
+.study-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 120rpx;
+  padding: 0 64rpx;
+}
+
+.study-empty-icon {
+  font-size: 80rpx;
+}
+
+.study-empty-title {
+  margin-top: 24rpx;
+  font-size: 30rpx;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.study-empty-hint {
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  color: var(--color-text-hint);
+  text-align: center;
+  line-height: 1.6;
+}
+
+.study-login-btn {
+  margin-top: 40rpx;
+  padding: 20rpx 80rpx;
+  background: var(--color-brand);
+  color: #ffffff;
+  font-size: 28rpx;
+  border-radius: 44rpx;
+}

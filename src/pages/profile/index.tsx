@@ -148,6 +148,12 @@ export default function ProfilePage() {
       <View className='profile-section'>
         <Text className='section-title'>设置</Text>
 
+        <View className='profile-row' onClick={() => Taro.navigateTo({ url: '/pages/study/index' })}>
+          <Text className='profile-row-icon'>📚</Text>
+          <Text className='profile-row-label'>学习本（生词/错题）</Text>
+          <Text className='profile-row-arrow'>›</Text>
+        </View>
+
         <View className='profile-row' onClick={() => Taro.navigateTo({ url: '/pages/web-import/index' })}>
           <Text className='profile-row-icon'>🔗</Text>
           <Text className='profile-row-label'>链接导入</Text>
