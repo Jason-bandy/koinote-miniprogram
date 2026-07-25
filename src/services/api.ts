@@ -12,6 +12,7 @@ import type {
   WeeklyReportResponse,
 } from '@/types/api'
 import type { RecordDetail, TagModel } from '@/types/record'
+import type { MistakeItem, VocabularyItem } from '@/types/study'
 
 // ── Records ───────────────────────────────────────────────────────────────────
 
@@ -198,5 +199,29 @@ export async function importWebUrl(
     url: '/api/v1/web-import',
     method: 'POST',
     data: { url },
+  })
+}
+
+// ── Study (生词本/错题本) ─────────────────────────────────────────────────────
+
+export async function listVocabulary(params?: {
+  limit?: number
+  offset?: number
+}): Promise<VocabularyItem[]> {
+  return request<VocabularyItem[]>({
+    url: '/api/v1/study/vocabulary',
+    method: 'GET',
+    data: params,
+  })
+}
+
+export async function listMistakes(params?: {
+  limit?: number
+  offset?: number
+}): Promise<MistakeItem[]> {
+  return request<MistakeItem[]>({
+    url: '/api/v1/study/mistakes',
+    method: 'GET',
+    data: params,
   })
 }

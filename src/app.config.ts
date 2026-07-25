@@ -4,6 +4,7 @@ export default {
     'pages/library/index',
     'pages/search/index',
     'pages/report/index',
+    'pages/study/index',
     'pages/login/index',
     'pages/bind-account/index',
     'pages/profile/index',
